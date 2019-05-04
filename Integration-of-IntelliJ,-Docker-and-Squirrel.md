@@ -26,7 +26,7 @@
       * grep -Evi “string_1|string_2|string3...” mylog.log
 
 To start each container seperately, use the following commands
-   * docker build -f Dockerfile.frontier -t squirrel.frontier -t dicegroup/squirrel-frontier .
-   * docker build -f Dockerfile.worker -t squirrel.worker -t dicegroup/squirrel-worker .
+   * docker build -f Dockerfile.frontier -t squirrel.frontier .
+   * docker build -f Dockerfile.worker -t squirrel.worker .
    * docker build -f Dockerfile.mockup -t squirrel.mockup .
    * docker build -f Dockerfile.web -t squirrel.web .
