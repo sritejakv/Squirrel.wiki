@@ -10,6 +10,6 @@ Google Drive : https://drive.google.com/open?id=1R1pHo4rW-DPdfuk5DG1O-GNXPkMEFWF
 
 Weekly Report: https://docs.google.com/forms/d/1y24A3QBLk4RoEWz76EykVXaS2zsEOzY8G73g5kQTn4A/viewform?edit_requested=true
 
-Weekly Task-breakdown and Milestones: Yet to decide
+Weekly Task-breakdown and Milestones: https://docs.google.com/spreadsheets/d/1HQDtvhfBT0TsJd9Hn7sqpBa6wz_Mx8B_WAlzu0kMtGo/edit?usp=sharing
 
 Kanboard link : https://kanboard.cs.uni-paderborn.de/login
