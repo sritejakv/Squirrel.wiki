@@ -4,7 +4,7 @@
 
 * Steps:
 1. Open IntelliJ and start Docker.
-2. The working java executable file for the container is built by: mvn clean package -U -DskipTests
+2. The working java executable file for the container is built by: mvn clean install -U -DskipTests
 3. Creating individual images for worker and frontier:  
    * docker build -t squirrel.worker -f Dockerfile.worker .
    * docker build -t squirrel.frontier -f Dockerfile.frontier .
